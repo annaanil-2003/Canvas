@@ -1,0 +1,50 @@
+body{
+    background-color: white;
+    font-family: 'Inter', sans-serif;
+}
+.img1{
+    margin-left: 45vw;
+}
+.head1{
+    font-family: 'Inter', sans-serif;
+    margin-left: 35%;
+    font-size: 2.5rem;
+}
+.para1{
+    font-family: 'Inter', sans-serif;
+    margin-left: 39%;
+    margin-top: -1.5%;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1D1B20;
+    margin-bottom: 4%;
+}
+.box{
+    width: 25%;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid #E3E5E5;
+    margin-left: 39%;
+    font-size: 1.3rem;
+    padding-left: 1%;
+    font-weight: 100;
+    color: #72777A;
+    display: flex;
+    margin-top: 2%;
+}
+.box1{
+    margin-left: 40%;
+    margin-top: 2%;
+    font-size: smaller;
+}
+.btn{
+    width: 26%;
+    height: 50px;
+    margin-left: 39%;
+    background-color: #6B4EFF;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    font-size: larger;
+    margin-top: 6%;
+}
